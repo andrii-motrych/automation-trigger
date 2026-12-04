@@ -22,12 +22,13 @@ class AutomationTriggerBinarySensor(BinarySensorEntity, RestoreEntity):
     """On/off state of a toggle item, restored across restarts."""
 
     _attr_has_entity_name = True
+    _attr_name = "state"
 
     def __init__(self, data: AutomationTriggerData) -> None:
         self._data = data
         self._attr_unique_id = f"{data.entry.entry_id}_state"
         self._attr_device_info = data.device_info
-        self._attr_icon = "mdi:toggle-switch"
+        self._attr_icon = "mdi:toggle-switch-variant"
 
     @property
     def is_on(self) -> bool:

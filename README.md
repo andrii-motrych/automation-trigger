@@ -1,5 +1,7 @@
 # Automation Trigger
 
+![Automation Trigger logo](logo.svg)
+
 A virtual device for Home Assistant. Each item you add becomes a device
 with a switch (or a toggle button) — turning it on runs one of your
 existing automations, turning it off runs another.
@@ -26,7 +28,9 @@ existing automations, turning it off runs another.
   runs. State survives a restart (restored, no automation runs on restore).
 - **Toggle** — a button plus a binary sensor showing the current state.
   Each press flips on → off → on. Pressing it when off runs the ON
-  automation; pressing it when on runs the OFF automation.
+  automation; pressing it when on runs the OFF automation. The button is
+  named after the device, and the state sensor is named "<device> state"
+  with a different icon, so the two are easy to tell apart.
 
 ## Changing the automations later
 
