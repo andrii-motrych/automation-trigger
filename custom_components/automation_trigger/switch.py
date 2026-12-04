@@ -33,6 +33,10 @@ class AutomationTriggerSwitch(SwitchEntity, RestoreEntity):
     def is_on(self) -> bool:
         return self._data.state
 
+    @property
+    def extra_state_attributes(self) -> dict:
+        return self._data.extra_attributes
+
     async def async_turn_on(self, **kwargs) -> None:
         await self._data.async_set_state(True)
 

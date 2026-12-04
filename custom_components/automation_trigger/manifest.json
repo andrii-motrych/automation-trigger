@@ -1,1 +1,1 @@
-{"config_flow":true,"domain":"automation_trigger","integration_type":"helper","iot_class":"calculated","name":"Automation Trigger","version":"1.0.2"}
+{"codeowners":["@andrii-motrych"],"config_flow":true,"documentation":"https://github.com/andrii-motrych/automation-trigger","domain":"automation_trigger","integration_type":"helper","iot_class":"calculated","issue_tracker":"https://github.com/andrii-motrych/automation-trigger/issues","name":"Automation Trigger","version":"1.0.3"}

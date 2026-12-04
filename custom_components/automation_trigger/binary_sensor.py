@@ -34,6 +34,10 @@ class AutomationTriggerBinarySensor(BinarySensorEntity, RestoreEntity):
     def is_on(self) -> bool:
         return self._data.state
 
+    @property
+    def extra_state_attributes(self) -> dict:
+        return self._data.extra_attributes
+
     async def async_added_to_hass(self) -> None:
         await super().async_added_to_hass()
         last = await self.async_get_last_state()
