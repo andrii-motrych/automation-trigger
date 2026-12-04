@@ -43,3 +43,6 @@ Configure) and pick different automations. The item reloads.
   actions run even if the automation itself is switched off or its
   conditions would not pass.
 - Add as many items as you like — one per device.
+- The integration icon shown in Home Assistant comes from the
+  `custom_components/automation_trigger/brand/` folder (`icon.png`,
+  `logo.png` and their `@2x` versions).
